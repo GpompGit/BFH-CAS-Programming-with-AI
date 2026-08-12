@@ -1,33 +1,3 @@
-# Word
-*.doc
-*.docx
-*.docm
-*.dot
-*.dotx
-*.dotm
-
-# Excel
-*.xls
-*.xlsx
-*.xlsm
-*.xlsb
-*.xlt
-*.xltx
-*.xltm
-*.csv
-
-# PowerPoint
-*.ppt
-*.pptx
-*.pptm
-*.pps
-*.ppsx
-*.pot
-*.potx
-
-# PDF
-*.pdf
-
 # Office lock/temp files
 ~$*
 ~WRL*.tmp
